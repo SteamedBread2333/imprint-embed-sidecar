@@ -56,7 +56,7 @@ Default model IDs are in `imprint.plugin.json` (`configSchema`). Override at run
 
 Imprint gate order (when cos ≥ threshold): **contradiction** → **entailment** → **high cosine block**. Bidirectional relate merges max(contradiction/entailment) in Go.
 
-Sidecar not ready → imprint falls back to lexical (Jaccard); `add` still works.
+Sidecar not ready → `add` still works, but imprint only rejects exact duplicates (same claim text in a shared scope); paraphrases are written as new rules.
 
 ## Tune & verify
 

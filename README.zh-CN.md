@@ -56,7 +56,7 @@ config:
 
 imprint 语义闸顺序（cos ≥ 阈值后）：**contradiction** → **entailment** → **高 cos 兜底**。双向 relate 在 Go 侧合并 max 分数。
 
-sidecar 未 ready → imprint 降级 Jaccard，`add` 仍可用。
+sidecar 未 ready → `add` 仍可用，但 imprint 只拒绝完全相同的规则（共同 scope 内 claim 文本相同），改述会写成新规则。
 
 ## 标定与回归
 
